@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Client Registration</title>
+
+    <link rel="stylesheet" href="client.css" />
+</head>
+<body>
+
+    <div class="container">
+        <form id="registerForm" class="register-form">
+
+            <h2>Client Registration</h2>
+
+            <div class="form-group">
+                <label>Company Name</label>
+                <input type="text" id="client_company_name" required placeholder="Enter Your Business Name" />
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="text" id="client_phone" required placeholder="Enter Phone Number"/>
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="client_email_id" required  placeholder="Enter Your Email"/>
+            </div>
+
+            <div class="form-group">
+                <label>Address</label>
+                <input id="client_address" required placeholder="Enter Your Business Add"/>
+            </div>
+<!-- 
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="client_is_active" checked />
+                <label for="client_is_active"> Is Client Active</label>
+            </div> -->
+
+            <button type="submit">Register</button>
+
+            <p id="message"></p>
+
+        </form>
+      <table border="1">
+        <thead>
+            <tr>
+                <th>Client_ID</th>
+                <th>Client_Nme</th>
+                <th>Client_Phone</th>
+                <th>Client_Email</th>
+                <th>Client_Address</th>
+                <th>Client_Creatd_Date</th>
+            </tr>
+        </thead>
+        <tr id="state-table-body">
+           <tr>
+
+           <!-- </tr><td>1</td>
+           <td>Amol Kokat</td>
+           <td>7507958021</td>
+           <td>akokat@85.gmail.com</td>
+           <td>Apati</td>  
+           <td>27-06-2026</td> -->
+        </tr>
+           
+        </tbody>
+    </table>
+</div>
+
+
+    <script src="client.js"></script>
+</body>
+</html> 
